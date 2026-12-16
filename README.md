@@ -1,3 +1,5 @@
+<p align="center"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&amp;size=24&amp;duration=3000&amp;pause=800&amp;color=E1141A&amp;center=true&amp;vCenter=true&amp;width=620&amp;height=50&amp;lines=Web+Developer;Building+with+TypeScript+and+React;Interactive+3D+web+experiences" alt="Typing introduction" width="620"></p>
+
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img src="profile/cards/header-dark.svg" alt="MARWAN — Web Developer, YEMEN" width="100%"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-dark.svg" alt="About — recent work as a git log graph" width="100%"></picture></p>
@@ -8,6 +10,8 @@
 <picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" alt="Languages — TypeScript 79.6%, HTML 16.1%, JavaScript 3.2%, CSS 1.1%" width="49%"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="Contributions — 68 total, current streak 1 days, longest 4 days" width="100%"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marwanmukhtar2010-droid/marwanmukhtar2010-droid/output/github-contribution-grid-snake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marwanmukhtar2010-droid/marwanmukhtar2010-droid/output/github-contribution-grid-snake.svg"><img src="https://raw.githubusercontent.com/marwanmukhtar2010-droid/marwanmukhtar2010-droid/output/github-contribution-grid-snake.svg" alt="GitHub contribution grid snake animation" width="100%"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg"><img src="profile/cards/projects-dark.svg" alt="Projects — 4 repositories" width="100%"></picture></p>
 

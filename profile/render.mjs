@@ -808,8 +808,27 @@ function picture(name, alt, width, scheme, labels) {
 const row = (items) => `<p align="center">${items.join('\n')}</p>`;
 const wrapA = (url, pic) => `<a href="${esc(url)}">${pic}</a>`;
 
+function typingPicture(cfg) {
+  const param = (s) => encodeURIComponent(s).replace(/%20/g, '+');
+  const lines = [cfg.role, 'Building with TypeScript and React', 'Interactive 3D web experiences']
+    .map(param)
+    .join(';');
+  const url = `https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=24&duration=3000&pause=800&color=E1141A&center=true&vCenter=true&width=620&height=50&lines=${lines}`;
+  return `<img src="${esc(url)}" alt="Typing introduction" width="620">`;
+}
+
+function snakePicture(cfg, scheme) {
+  const base = `https://raw.githubusercontent.com/${cfg.username}/${cfg.username}/output`;
+  const alt = 'GitHub contribution grid snake animation';
+  if (scheme) {
+    return `<img src="${base}/github-contribution-grid-snake${scheme === 'dark' ? '-dark' : ''}.svg" alt="${alt}" width="100%">`;
+  }
+  return `<picture><source media="(prefers-color-scheme: dark)" srcset="${base}/github-contribution-grid-snake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="${base}/github-contribution-grid-snake.svg"><img src="${base}/github-contribution-grid-snake.svg" alt="${alt}" width="100%"></picture>`;
+}
+
 function readmeBody(cfg, labels, scheme) {
   const blocks = [];
+  blocks.push(row([typingPicture(cfg)]));
   blocks.push(row([picture('header', labels.get('header'), '100%', scheme, labels)]));
   blocks.push(row([picture('about', labels.get('about'), '100%', scheme, labels)]));
   blocks.push(row([picture('stack', labels.get('stack'), '100%', scheme, labels)]));
@@ -818,6 +837,7 @@ function readmeBody(cfg, labels, scheme) {
     picture('languages', labels.get('languages'), '49%', scheme, labels),
   ]));
   blocks.push(row([picture('streak', labels.get('streak'), '100%', scheme, labels)]));
+  blocks.push(row([snakePicture(cfg, scheme)]));
   blocks.push(row([picture('projects', labels.get('projects'), '100%', scheme, labels)]));
 
   for (let i = 0; i < cfg.projects.length; i += 2) {
