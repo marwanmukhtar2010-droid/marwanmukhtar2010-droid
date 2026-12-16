@@ -1,0 +1,64 @@
+{
+  "username": "marwanmukhtar2010-droid",
+  "name": "MARWAN",
+  "role": "Web Developer",
+  "location": "YEMEN",
+  "photo": "profile/assets/photo.jpg",
+
+  "about": [
+    { "message": "Building AL-HUSSAM Micro Line with TypeScript and Convex", "date": "2026-10-06" },
+    { "message": "Shipped an interactive 3D Arabian horse experience", "date": "2026-10-03" },
+    { "message": "Built a bilingual personal portfolio website", "date": "2026-10-03" },
+    { "message": "Made a 2D Dragon Ball fighting game in the browser", "date": "2026-10-03" }
+  ],
+
+  "stack": [
+    "TypeScript",
+    "React",
+    "Vite",
+    "Tailwind CSS",
+    "Three.js",
+    "HTML5",
+    "CSS",
+    "JavaScript",
+    "Convex",
+    "GitHub",
+    "Git"
+  ],
+
+  "projects": [
+    {
+      "name": "al-hussam-micro-line",
+      "url": "https://github.com/marwanmukhtar2010-droid/al-hussam-micro-line",
+      "description": "Micro-line app built with Vite, TypeScript, React 19 and Tailwind v4, with a Convex backend and auth.",
+      "language": "TypeScript",
+      "tags": ["TypeScript", "React", "Vite"]
+    },
+    {
+      "name": "arabian-horse-3d-experience",
+      "url": "https://github.com/marwanmukhtar2010-droid/arabian-horse-3d-experience",
+      "description": "Interactive WebGL 3D Arabian horse visualization with camera controls and an Arabic cinematic interface.",
+      "language": "HTML",
+      "tags": ["Three.js", "WebGL", "3D"]
+    },
+    {
+      "name": "personal-profile-portfolio",
+      "url": "https://github.com/marwanmukhtar2010-droid/personal-profile-portfolio",
+      "description": "Bilingual personal portfolio with Arabic/English support, RTL/LTR switching and animated sections.",
+      "language": "HTML",
+      "tags": ["HTML5", "CSS3", "RTL"]
+    },
+    {
+      "name": "dragon-ball-2d-game",
+      "url": "https://github.com/marwanmukhtar2010-droid/dragon-ball-2d-game",
+      "description": "Browser-based 2D fighting game with character selection, AI difficulty, arenas and touch controls.",
+      "language": "HTML",
+      "tags": ["HTML5", "CSS3", "Game"]
+    }
+  ],
+
+  "links": {
+    "github": "https://github.com/marwanmukhtar2010-droid",
+    "email": "mailto:marwanmukhtar2010@gmail.com"
+  }
+}
