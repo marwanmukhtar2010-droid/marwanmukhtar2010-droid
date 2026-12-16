@@ -838,6 +838,7 @@ function readmeBody(cfg, labels, scheme) {
   ]));
   blocks.push(row([picture('streak', labels.get('streak'), '100%', scheme, labels)]));
   blocks.push(row([snakePicture(cfg, scheme)]));
+  blocks.push(row(['<img src="metrics.svg" alt="GitHub metrics" width="100%">']));
   blocks.push(row([picture('projects', labels.get('projects'), '100%', scheme, labels)]));
 
   for (let i = 0; i < cfg.projects.length; i += 2) {

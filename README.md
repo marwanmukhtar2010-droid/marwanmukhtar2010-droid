@@ -13,6 +13,8 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marwanmukhtar2010-droid/marwanmukhtar2010-droid/output/github-contribution-grid-snake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marwanmukhtar2010-droid/marwanmukhtar2010-droid/output/github-contribution-grid-snake.svg"><img src="https://raw.githubusercontent.com/marwanmukhtar2010-droid/marwanmukhtar2010-droid/output/github-contribution-grid-snake.svg" alt="GitHub contribution grid snake animation" width="100%"></picture></p>
 
+<p align="center"><img src="metrics.svg" alt="GitHub metrics" width="100%"></p>
+
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg"><img src="profile/cards/projects-dark.svg" alt="Projects — 4 repositories" width="100%"></picture></p>
 
 <p align="center"><a href="https://github.com/marwanmukhtar2010-droid/al-hussam-micro-line"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg"><img src="profile/cards/project-1-dark.svg" alt="al-hussam-micro-line — Micro-line app built with Vite, TypeScript, React 19 and Tailwind v4, with a Convex backend and auth." width="49%"></picture></a>
