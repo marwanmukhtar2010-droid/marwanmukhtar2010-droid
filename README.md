@@ -6,10 +6,10 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-dark.svg" alt="Stack — 11 tools" width="100%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" alt="Stats — 78 commits, 1 PRs, 0 issues, 0 stars, 9 repos" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" alt="Languages — TypeScript 56.8%, JavaScript 22.2%, HTML 15.3%, Python 3.4%, other 2.3%" width="49%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" alt="Stats — 88 commits, 1 PRs, 0 issues, 0 stars, 9 repos" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" alt="Languages — TypeScript 51.0%, JavaScript 28.6%, HTML 13.8%, Python 4.3%, other 2.2%" width="49%"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="Contributions — 88 total, current streak 2 days, longest 4 days" width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" alt="Contributions — 98 total, current streak 4 days, longest 4 days" width="100%"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marwanmukhtar2010-droid/marwanmukhtar2010-droid/output/github-contribution-grid-snake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marwanmukhtar2010-droid/marwanmukhtar2010-droid/output/github-contribution-grid-snake.svg"><img src="https://raw.githubusercontent.com/marwanmukhtar2010-droid/marwanmukhtar2010-droid/output/github-contribution-grid-snake.svg" alt="GitHub contribution grid snake animation" width="100%"></picture></p>
 
